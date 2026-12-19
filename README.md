@@ -47,7 +47,7 @@ A modern, responsive anime discovery and streaming platform UI built using HTML5
 
 1. Clone this repository:
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   https://bibekdas2006.github.io/OtakuHub/
    ```
 2. Open the project folder in Visual Studio Code.
 3. Open `index.html` in your browser or use Live Server.
